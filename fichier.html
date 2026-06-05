@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cours HTML Débutant</title>
+<style>
+  body { font-family: Arial; max-width: 800px; margin: 0 auto; padding: 20px; background: #f3f4f6; }
+  h1 { color: #667eea; text-align: center; }
+ .card { background: white; padding: 20px; margin: 20px 0; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+  code { background: #e5e7eb; padding: 2px 6px; border-radius: 4px; }
+ .exo { margin-top: 15px; }
+  input, button { padding: 8px; margin-top: 5px; }
+ .result { margin-top: 10px; font-weight: bold; color: #16a34a; }
+</style>
+</head>
+<body>
+<h1>Apprendre HTML en 5 min</h1>
+
+<div class="card">
+  <h2>1. Les titres</h2>
+  <p>Code : <code>&lt;h1&gt;Mon titre&lt;/h1&gt;</code></p>
+  <div class="exo">
+    <input type="text" id="titre" placeholder="Écris un titre">
+    <button onclick="afficherTitre()">Afficher</button>
+    <div id="res1" class="result"></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>2. Les paragraphes</h2>
+  <p>Code : <code>&lt;p&gt;Mon texte&lt;/p&gt;</code></p>
+  <p>Un paragraphe sert à écrire du texte normal sur ton site.</p>
+</div>
+
+<script>
+function afficherTitre() {
+  let t = document.getElementById('titre').value;
+  document.getElementById('res1').innerHTML = `<h3>${t}</h3>`;
+}
+</script>
+</body>
+</html>
